@@ -15,4 +15,5 @@
 * send signal to device (e.g. disable closing vehicle doors automatically)
 * check if app has Bluetooth permissions
 * check is Bluetooth & Location enabled
+* estimate distance
 * asymmetric cryptography
