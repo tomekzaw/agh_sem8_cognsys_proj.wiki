@@ -1,4 +1,4 @@
-## MVP
+## Done
 * list multiple beacons
 * implement example mocks on ESP
   * public transport vehicles
@@ -7,7 +7,7 @@
     ```
   * traffic lights
     ```json
-    {"type":"TRAFFIC_LIGHTS","current":"RED","next":"GREEN","seconds":12}
+    {"type":"TRAFFIC_LIGHTS","color":"RED","seconds":12}
     ```
 * proper voice messages
 
@@ -16,4 +16,6 @@
 * check if app has Bluetooth permissions
 * check is Bluetooth & Location enabled
 * estimate distance
+
+## Won't do
 * asymmetric cryptography
